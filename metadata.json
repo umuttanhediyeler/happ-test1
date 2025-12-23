@@ -1,0 +1,8 @@
+{
+  "name": "HELLO Campus",
+  "description": "A unified campus platform separating social connections, professional development, and community announcements into distinct spaces.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
